@@ -16,3 +16,5 @@ Then type a spring command such as `spring rspec` followed by `spring status` to
 If Spring is running then add the following line to ~/.bashrc
 
     export SPRING_TMP_PATH="/home/vagrant/spring_tmp" # Temp PATH for spring
+
+Special thanks to George Brocklehurst for the solution & obromios for the summary.
