@@ -9,7 +9,7 @@ If you're working in a directory that's mounted from the host machine you can't 
 
 In order to fix this, you need to create a temporary directory on the virtual machine which is not a shared folder and is on the virtual machine. For example if your ~ directory is /home/vagrant, then type the following:
 
-    mkdir ~/spring_tmp; export SPRING_TMP_PATH=/home/vagrant/spring_tmpmkdir ~/spring_tmp
+    mkdir ~/spring_tmp; export SPRING_TMP_PATH=/home/vagrant/spring_tmp
 
 Then type a spring command such as `spring rspec` followed by `spring status` to check the server is running.
 
