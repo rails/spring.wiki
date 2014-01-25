@@ -8,7 +8,7 @@ Now, the challenge becomes: how do I use one method to execute spring-driven com
 
 One solution (for bash shell):
 
-```
+```bash
 # .bash_profile
 rakec()   { type ./bin/rake >/dev/null; if [ $? -eq 0 ]; then ./bin/rake $*; else bundle exec rake $*; fi }
 railsc()  { type ./bin/rails >/dev/null; if [ $? -eq 0 ]; then ./bin/rails $*; else rails $*; fi }
@@ -18,7 +18,7 @@ The naming I used here is just short for "rake command" and "rails command" -- u
 
 Now you can use the `rakec` and `railsc` commands directly, or integrate them into your own macros. For example:
 
-```
+```bash
 # .bash_profile
 rc() { railsc console $*; }
 rs() { railsc server $*; }
