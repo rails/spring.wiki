@@ -25,6 +25,6 @@ rs() { railsc server $*; }
 rg() { railsc generate $*; }
 
 rr() { rakec routes; }
-rt()      { rakec test $*; }
-rtprep()  { rakec db:test:prepare; }
+rt() { rakec test $*; }
+rtprep() { rakec db:test:prepare; }
 ```
