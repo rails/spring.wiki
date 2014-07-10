@@ -1,0 +1,1 @@
+There's an oh-my-zsh plugin for adding autocompletion to spring [here](https://github.com/robbyrussell/oh-my-zsh/pull/2944/files)
