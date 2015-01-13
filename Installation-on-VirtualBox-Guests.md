@@ -1,3 +1,5 @@
+**NOTE**: As of v0.9.2, this is not necessary anymore.
+
 # Installation on VirtualBox Guest Systems
 If you're working in a directory that's mounted from the host machine you can't do certain file operations.  In particular, if the directory Spring uses for its tmp files are in a shared directory then you will get the following type of error:
 
@@ -23,4 +25,3 @@ export SPRING_TMP_PATH=/home/vagrant/spring_tmp # Temp PATH for spring
 ```
 
 Credit for this goes to George Brocklehurst and Justin Leveck.
-
