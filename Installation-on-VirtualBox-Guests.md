@@ -1,4 +1,4 @@
-**NOTE**: As of v0.9.2, this is not necessary anymore.
+**NOTE**: As of [v0.9.2](https://github.com/rails/spring/blob/master/CHANGELOG.md#092), this is not necessary anymore.
 
 # Installation on VirtualBox Guest Systems
 If you're working in a directory that's mounted from the host machine you can't do certain file operations.  In particular, if the directory Spring uses for its tmp files are in a shared directory then you will get the following type of error:
